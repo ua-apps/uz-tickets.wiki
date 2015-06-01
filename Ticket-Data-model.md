@@ -12,7 +12,7 @@ After scanning ticket we have next text data:
     MПC
     
     0.00
-     
+    
     
     000B37D3-61738C35-0001
     
